@@ -56,3 +56,14 @@ Default: owl-slider-wrapper
 Example:
 
 `[posts id="my-posts"]`
+***
+
+`numcols`(optional)
+
+Used for adding an identification name to the element which will contain the posts.
+
+Default: owl-slider-wrapper
+
+Example:
+
+`[posts id="my-posts"]`
