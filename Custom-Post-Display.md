@@ -1,16 +1,16 @@
-###Short code Summary
+###Shortcode Summary
 
-This short Code will be used to display a listing of post items on any given page.
+This shortcode will be used to display a listing of post items on any given page.
 
 ***
 
-###Example 1
+###Use case 1
 
 User wishes to simply show the latest posts on homepage.
 
 ***
 
-###Example 2
+###Use case 2
 
 User wants to display a grid type listing for his custom post type.
 
