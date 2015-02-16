@@ -8,10 +8,10 @@ User purchases a theme and wants to highlight their portfolio of works in a cool
 
 ##Elements Utilized
 
--Title
--Featured Image
--Excerpt
--View Project Link
+* Title
+* Featured Image
+* Excerpt
+* View Project Link
 
 ##Parameters
 
