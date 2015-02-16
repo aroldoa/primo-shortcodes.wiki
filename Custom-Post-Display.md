@@ -51,7 +51,7 @@ Example:
 
 Used for adding an identification name to the element which will contain the posts.
 
-Default: owl-slider-wrapper
+_Default: owl-slider-wrapper_
 
 Example:
 
@@ -62,7 +62,7 @@ Example:
 
 With this attribute, the user can specify the number of columns to be used for displaying his posts.
 
-Default: 4
+_Default: 4_
 
 Example:
 
