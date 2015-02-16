@@ -6,7 +6,7 @@ This shortcode will be used to display a listing of post items on any given page
 
 ##Use cases
 
-### Latest posts
+### 1. Latest posts
 User wishes to simply show posts from the beginning of time.
 
 Example:
