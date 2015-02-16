@@ -63,6 +63,7 @@ Example:
 With this attribute, the user can specify the number of columns to be used for displaying his posts.
 
 _Default: 4_
+
 _Note: number of columns is based on the default 12 columns if twitter bootstrap._
 Example:
 
