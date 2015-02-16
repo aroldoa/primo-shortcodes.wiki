@@ -6,15 +6,23 @@ This shortcode will be used to display a listing of post items on any given page
 
 ##Use cases
 
-### 1. Latest posts
+### 1. Oldest posts
 User wishes to simply show posts from the beginning of time.
 
 Example:
 
 `[posts order="ASC" orderby="date"]`
 
+Note:
 
-User wants to display a grid type listing for his custom post type.
+The orderby attribute is set to "date" by default.
+
+### 2. Latest posts
+User wants to display his custom post type of projects in a ladder type grid.
+
+Example:
+
+`[posts gridtype="ladder" cptname="projects"]`
 
 ***
 ##Elements Utilized
