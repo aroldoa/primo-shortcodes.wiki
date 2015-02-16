@@ -42,6 +42,7 @@ User wants to display a grid type listing for his custom post type.
 The `id` parameter is used for adding an identification name to the element which will contain the posts.
 
 Default: owl-slider-wrapper
+
 Example:
 
 `[posts id="my-posts"]`
