@@ -1,21 +1,23 @@
-###Shortcode Summary
+##Shortcode Summary
 
 This shortcode will be used to display a listing of post items on any given page.
 
 ***
 
-###Use case 1
+##Use cases
 
-User wishes to simply show the latest posts on homepage.
+### Latest posts
+User wishes to simply show posts from the beginning of time.
 
-***
+Example:
 
-###Use case 2
+`[posts order="ASC" orderby="date"]`
+
 
 User wants to display a grid type listing for his custom post type.
 
 ***
-###Elements Utilized
+##Elements Utilized
 
 * Title
 * Featured Image
@@ -25,7 +27,7 @@ User wants to display a grid type listing for his custom post type.
 
 ***
 
-###Attributes
+##Attributes
 * id
 * numcols
 * cptname
@@ -36,7 +38,7 @@ User wants to display a grid type listing for his custom post type.
 * owlslider
 
 
-###Attributes Explained
+##Attributes Explained
 `id`(optional)
 
 Used for adding an identification name to the element which will contain the posts.
