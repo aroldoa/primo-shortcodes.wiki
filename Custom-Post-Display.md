@@ -46,7 +46,7 @@ Example:
 * owlslider
 
 
-##Attributes Explained
+###Attributes Explained
 `id`(optional)
 
 Used for adding an identification name to the element which will contain the posts.
