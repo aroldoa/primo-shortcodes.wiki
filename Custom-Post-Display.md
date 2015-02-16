@@ -60,10 +60,10 @@ Example:
 
 `numcols`(optional)
 
-Used for adding an identification name to the element which will contain the posts.
+With this attribute, the user can specify the number of columns to be used for displaying his posts.
 
-Default: owl-slider-wrapper
+Default: 4
 
 Example:
 
-`[posts id="my-posts"]`
+`[posts numcols="4"]`
