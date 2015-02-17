@@ -81,3 +81,15 @@ _Default: 4_
 Example:
 
 `[posts numposts="20"]`
+
+***
+
+`cptname`(optional)
+
+This attribute retrieves all posts from said Custom Post Type, hence the cpt abbreviation.
+
+_Default: post_
+
+Example:
+
+`[posts cptname="projects"]`
