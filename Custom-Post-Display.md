@@ -187,6 +187,7 @@ _Default: false_
 _Note 1: The number of columns will affect the owl slider. As of this writing, Owl Slider has been assigned the following fixed values:
 
 `itemsDesktop      : [1199,3] `
+
 `itemsDesktopSmall : [979 ,3] `
 
 What this means is that we have two different sizes, each with a set amount of columns, in this case 3. These values are not dynamic as of yet.
