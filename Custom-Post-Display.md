@@ -161,3 +161,17 @@ _Note: All wordpress orderby parameters are accepted. A list of orderby paramete
 Example:
 
 `[posts orderby="title"]`
+
+***
+
+`order`(optional)
+
+Orders posts in an ascending or descending manner.
+
+_Default: DESC_
+
+_Note: More information can be found here: [Order and Orderby](http://codex.wordpress.org/Class_Reference/WP_Query#Order_.26_Orderby_Parameters)_
+
+Example:
+
+`[posts order="ASC"]`
