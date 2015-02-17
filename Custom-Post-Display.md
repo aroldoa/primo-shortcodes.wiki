@@ -175,3 +175,22 @@ _Note: More information can be found here: [Order and Orderby](http://codex.word
 Example:
 
 `[posts order="ASC"]`
+
+***
+
+`owlslider`(optional)
+
+Determines whether or not an Owl Slider will be used to display posts
+
+_Default: false_
+
+_Note: The number of columns will affect the owl slider. As of this writing, Owl Slider has been assigned the following fixed values:
+
+`* itemsDesktop      : [1199,3]
+ * itemsDesktopSmall : [979 ,3]`
+
+What this means is that we have two different sizes, each with a set amount of columns, in this case 3. These values are not dynamic as of yet.
+
+Example:
+
+`[posts orderby="title"]`
