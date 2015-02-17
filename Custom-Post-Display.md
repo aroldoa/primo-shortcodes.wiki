@@ -190,7 +190,7 @@ _Note 1: The number of columns will affect the owl slider. As of this writing, O
 
 `itemsDesktopSmall : [979 ,3] `
 
-What this means is that we have two different sizes, each with a set amount of columns, in this case 3. These values are not dynamic as of yet.
+What this means is that we have two different sizes, each with a set amount of columns, in this case 3. For example if we have a device that has a screen width equal or less than 1199 then owl slider will change the number of columns to 3. The same idea goes for DesktopSmall.
 
 Note 2: The number of seconds for autoplay is 3_
 
