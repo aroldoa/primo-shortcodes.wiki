@@ -125,3 +125,25 @@ This grid type creates a gutterless grid of posts where the post text is display
 Example:
 
 `[posts gridtype="lgrid"]`
+
+***
+
+`type`(optional)
+
+Grabs all posts by this type.
+
+Possible values are:
+
+`mostviews`
+
+Uses the `post_views_count` meta key to select posts which have the most views.
+
+`featured`
+
+Uses the `_featured` meta key to select posts that are featured.
+
+_Default: empty_
+
+Example:
+
+`[posts type="featured"]`
