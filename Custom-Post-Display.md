@@ -93,3 +93,35 @@ _Default: post_
 Example:
 
 `[posts cptname="projects"]`
+
+***
+
+`gridtype`(optional)
+
+Allows the user to choose between three different grid types.
+
+_Default: dgrid_
+
+Possible choices:
+
+`dgrid`
+
+Stands for Default Grid
+
+This grid displays posts in a normal grid with an image and title above the post excerpt.
+
+`lgrid`
+
+Stands for Ladder Grid
+
+This grid type displays the posts in a ladder type fashion where the post image is on the left or right and the text on the opposite side. Each consecutive post alters this display so for example you will have a post image on the left on the first post and on the second post the image will be displayed on the right.
+
+`fgrid`
+
+Stands for Flat Grid
+
+This grid type creates a gutterless grid of posts where the post text is displayed upon hovering over the post image.
+
+Example:
+
+`[posts gridtype="lgrid"]`
