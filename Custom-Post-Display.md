@@ -147,3 +147,16 @@ _Default: empty_
 Example:
 
 `[posts type="featured"]`
+
+***
+
+`orderby`(optional)
+
+Orders posts by specific parameter.
+
+_Default: date_
+
+_Note: All wordpress orderby parameters are accepted. A list of orderby parameters can be found here: [Order and Orderby](http://codex.wordpress.org/Class_Reference/WP_Query#Order_.26_Orderby_Parameters)
+Example:
+
+`[posts orderby="title"]`
