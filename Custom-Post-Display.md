@@ -68,4 +68,16 @@ _Note: number of columns is based on the default 12 columns of twitter bootstrap
 
 Example:
 
-`[posts numcols="4"]`
+`[posts numcols="3"]`
+
+***
+
+`numposts`(optional)
+
+With this attribute, the user can specify the number of posts per page.
+
+_Default: 4_
+
+Example:
+
+`[posts numposts="20"]`
