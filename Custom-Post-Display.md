@@ -118,7 +118,7 @@ This grid type creates a gutterless grid of posts where the post text is display
 
 Example:
 
-`[posts gridtype="lgrid"]`
+`[posts gridtype="ladder"]`
 
 ***
 
