@@ -11,7 +11,7 @@ User wishes to simply show posts from the beginning of time.
 
 Example:
 
-`[posts order="ASC" orderby="date"]`
+`[posts order="asc" orderby="date"]`
 
 Note:
 
