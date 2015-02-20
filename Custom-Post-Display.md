@@ -78,9 +78,18 @@ With this attribute, the user can specify the number of posts per page.
 
 _Default: 4_
 
-Example:
+Example 1:
+
+Grab 20 posts
 
 `[posts numposts="20"]`
+
+
+Example 2:
+
+Grab all posts
+
+`[posts numposts=-1]`
 
 ***
 
